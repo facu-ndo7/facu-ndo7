@@ -17,13 +17,7 @@ Soy Facu, estudiante de segundo año de la Tecnicatura Superior en Desarrollo de
 
 ## ⚡ Estadísticas de GitHub
 
-<img align="left" src="https://github-readme-stats.vercel.app/api?username=TU_USUARIO&show_icons=true&theme=gruvbox" alt="Estadísticas de GitHub" />
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=TU_USUARIO&layout=compact&theme=gruvbox" alt="Lenguajes más usados" />
+<img align="left" src="https://github-readme-stats.vercel.app/api?username=facu-ndo7&show_icons=true&theme=gruvbox" alt="Estadísticas de GitHub" />
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=facu-ndo7&layout=compact&theme=gruvbox" alt="Lenguajes más usados" />
 
 <br clear="left" />
-
-## 📌 Proyectos destacados
-
-<a href="https://github.com/TU_USUARIO/TU_REPOSITORIO"><img src="https://github-readme-stats.vercel.app/api/pin/?username=TU_USUARIO&repo=TU_REPOSITORIO&theme=gruvbox" alt="Proyecto destacado" /></a>
-
-![Visitas](https://visitor-badge.laobi.icu/badge?page_id=TU_USUARIO.TU_USUARIO)
