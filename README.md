@@ -1,6 +1,6 @@
-## Hola 👋
+## Hola!! 👋
 
-Soy Facu, estudiante de segundo año de la Tecnicatura Superior en Desarrollo de Software.
+Soy Facundo, estudiante de tercer año de la Tecnicatura Superior en Desarrollo de Software.
 
 ## 🚀💻 Tecnologías y herramientas
 
