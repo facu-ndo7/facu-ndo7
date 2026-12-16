@@ -14,10 +14,3 @@ Soy Facundo, estudiante de tercer año de la Tecnicatura Superior en Desarrollo 
 ![Git](https://img.shields.io/badge/Git-black?style=flat-square&logo=git)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github)
 ![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=flat-square)
-
-## ⚡ Estadísticas de GitHub
-
-<img align="left" src="https://github-readme-stats.vercel.app/api?username=facu-ndo7&show_icons=true&theme=gruvbox" alt="Estadísticas de GitHub" />
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=facu-ndo7&layout=compact&theme=gruvbox" alt="Lenguajes más usados" />
-
-<br clear="left" />
